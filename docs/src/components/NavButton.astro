@@ -1,0 +1,80 @@
+---
+import { Icon } from "astro-icon/components";
+
+interface Props {
+  href: string;
+  activeHref?: Array<string>;
+  icon: string;
+}
+
+const { href, icon, activeHref = [href] } = Astro.props;
+
+const currentPath = Astro.url.pathname;
+
+const isActive = () => {
+	for (let i = 0; i < activeHref.length; i++) {
+		const path = activeHref[i];
+		if (path !== '/imbroglio/' && path !== '/imbroglio') 
+		{
+			const a = currentPath.startsWith(path);
+    		if (a === true) 
+			{
+				return a;
+			}
+			continue
+		}
+        
+		if (currentPath === '/imbroglio/' || currentPath === '/imbroglio') 
+		{
+			return true
+		}	
+	}
+	return false
+};
+
+const active = isActive();
+---
+
+<a href={href} class="custom-btn" class:list={[active && 'active']}>
+	<Icon name={icon} />
+	<slot />
+</a>
+
+<style>
+	.custom-btn {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		gap: 0.25rem;
+
+		color: var(--sl-color-white);
+
+		box-sizing: border-box;
+
+		text-decoration: none;
+
+		padding: 0.6rem 1.2rem;
+
+		&:visited {
+            color: var(--sl-color-white);
+            border-color: var(--sl-color-gray-6);
+        }
+	}
+
+	.custom-btn:hover {
+        filter: brightness(0.85);
+        text-decoration: underline;
+    }
+
+	.custom-btn.active {
+        background-color: #007EA8;
+        border-color: #007EA8;
+		color: white;
+		text-decoration: none;
+        transform: translateY(-1px);
+	}
+
+	.custom-btn.active:hover {
+		text-decoration: underline;
+	}
+</style>

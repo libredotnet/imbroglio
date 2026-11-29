@@ -7,7 +7,7 @@ Sql Metal Integration
 
 *Currently only available on svn version  with mono 2.6.x*
 
-Imbroglio [Database Addin](/documentation/database-addin/) implements SqlMetal integration. The responsive addin for this integration is Imbroglio.Database.CodeGenerator:
+Imbroglio [Database Addin](/imbroglio/documentation/database-addin/) implements SqlMetal integration. The responsive addin for this integration is Imbroglio.Database.CodeGenerator:
 
 ![AddinManager.png](/imbroglio/images/271-AddinManager.png)
 

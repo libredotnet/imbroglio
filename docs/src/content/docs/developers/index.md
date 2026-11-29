@@ -4,10 +4,10 @@ title: Developers
 
 If you want to contribute to the development of Imbroglio, implement your own tools based on the platform, create new add-ins for the IDE, or just know more about the project, you'll find some useful information in this page. Here are some interesting links to start with:
 
--   [Articles](/developers/articles/): A collection of articles written by the Imbroglio community. You'll find technical documentation, tutorials and other useful information for learning about the Imbroglio platform.
--   [TODO](/archived/developers/todo/): A list of features we would like MD to have. If you want to contribute, just pick one of them and notify through the [mailing list](http://lists.ximian.com/mailman/listinfo/Imbroglio-list) that you are going to work on it.
--   The quick guide to [Development: Getting Started](/developers/articles/development-getting-started/).
--   [Development Roadmap](/archived/developers/roadmap/): What you need to know about the future plans of Imbroglio development.
+-   [Articles](/imbroglio/developers/articles/): A collection of articles written by the Imbroglio community. You'll find technical documentation, tutorials and other useful information for learning about the Imbroglio platform.
+-   [TODO](/imbroglio/archived/developers/todo/): A list of features we would like MD to have. If you want to contribute, just pick one of them and notify through the [mailing list](http://lists.ximian.com/mailman/listinfo/Imbroglio-list) that you are going to work on it.
+-   The quick guide to [Development: Getting Started](/imbroglio/developers/articles/development-getting-started/).
+-   [Development Roadmap](/imbroglio/archived/developers/roadmap/): What you need to know about the future plans of Imbroglio development.
 
 Contribute
 ----------
@@ -16,7 +16,7 @@ Imbroglio is always looking for contributors to help with development. If you ha
 
 ### Reporting Bugs
 
-Filing bugs is a very easy way to help contribute to any project. See the [Reporting Bugs](/help/reporting-bugs/) guide for more info.
+Filing bugs is a very easy way to help contribute to any project. See the [Reporting Bugs](/imbroglio/help/reporting-bugs/) guide for more info.
 
 ### Submitting Patches
 
@@ -62,7 +62,7 @@ Public/protected API should be documented using XML doc comments, but keep them 
 
 It's recommended to follow the .NET Framework Design Guidelines. If you do not have the excellent and detailed [book](http://www.amazon.com/dp/0321545613), there is also a free [digest](http://blogs.msdn.com/b/kcwalina/archive/2008/04/09/fdgdigest.aspx) and a section on [MSDN](http://msdn.microsoft.com/en-us/library/ms229042.aspx). There are also some [docs](http://msdn.microsoft.com/en-us/library/czefa0ke(v=vs.71).aspx "http://msdn.microsoft.com/en-us/library/czefa0ke(v=vs.71).aspx") for .NET 1.1 that mostly remain applicable to newer versions of the framework.
 
-You should also follow our [Human Interface Guidelines](/developers/articles/human-interface-guidelines/) when designing windows and dialogs.
+You should also follow our [Human Interface Guidelines](/imbroglio/developers/articles/human-interface-guidelines/) when designing windows and dialogs.
 
 ### A Note on Licensing
 

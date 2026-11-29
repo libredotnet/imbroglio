@@ -19,7 +19,7 @@ There are numerous goals that Imbroglio hopes to achieve. Some of these are:
 
 ### Under which license is Imbroglio available?
 
-The Imbroglio Core is licensed under the [LGPLv2](http://www.gnu.org/licenses/lgpl-2.1.html), though much of the code and add-ins are licensed under the MIT/X11 license. All the source code is available through the Github file repository. Read the [Download](/download/) page for directions on downloading the source.
+The Imbroglio Core is licensed under the [LGPLv2](http://www.gnu.org/licenses/lgpl-2.1.html), though much of the code and add-ins are licensed under the MIT/X11 license. All the source code is available through the Github file repository. Read the [Download](/imbroglio/download/) page for directions on downloading the source.
 
 ### Why another IDE for GNOME?
 
@@ -39,11 +39,11 @@ Imbroglio 0.10 and later has an integrated GUI designer based on [Stetic](http:/
 
 ### Does Imbroglio work on Windows?
 
-Yes. Imbroglio can be run on Windows, and can build, run and debug apps with either Mono or .NET. A Windows installer for Imbroglio is available in the [Download](/download/) page.
+Yes. Imbroglio can be run on Windows, and can build, run and debug apps with either Mono or .NET. A Windows installer for Imbroglio is available in the [Download](/imbroglio/download/) page.
 
 ### Does Imbroglio work on macOS?
 
-Yes, it is available on the [Download](/download/) page.
+Yes, it is available on the [Download](/imbroglio/download/) page.
 
 ### Can I compile my project with gmcs?
 
@@ -71,9 +71,9 @@ For all practical purposes, **no**.
 
 There was an experimental ASP.NET Visual Designer called AspNetEdit built in the Google Summer of Code 2005, and integrated into Imbroglio in 2006. It is present in Imbroglio SVN, and interested parties are welcome to build it and experiment with it, but it is **completely unsupported**.
 
-Although AspNetEdit can be used for simple demonstrations, it never reached a releasable state where it could be used for real projects, mainly because of Mozilla Composer's **extremely poor handling of modern HTML**. There were also many difficulties with embedding Mozilla/Gecko/Firefox, which made it very difficult to install the add-in successfully. As a result of this, a decision was made to [port AspNetEdit to the WebKit engine](/archived/developers/tasks/web-development/webkit-port-of-aspnetedit/#reasons-for-the-redesign). However, since completing this effort would be a massive undertaking, it has currently been put **on hold** in favour of features that will be more immediately useful to users.
+Although AspNetEdit can be used for simple demonstrations, it never reached a releasable state where it could be used for real projects, mainly because of Mozilla Composer's **extremely poor handling of modern HTML**. There were also many difficulties with embedding Mozilla/Gecko/Firefox, which made it very difficult to install the add-in successfully. As a result of this, a decision was made to [port AspNetEdit to the WebKit engine](/imbroglio/archived/developers/tasks/web-development/webkit-port-of-aspnetedit/#reasons-for-the-redesign). However, since completing this effort would be a massive undertaking, it has currently been put **on hold** in favour of features that will be more immediately useful to users.
 
-If you are interested in contributing to the designer, please email the [mailing list](/help/) or find Michael Hutchinson ('mhutch') on IRC.
+If you are interested in contributing to the designer, please email the [mailing list](/imbroglio/help/) or find Michael Hutchinson ('mhutch') on IRC.
 
 Troubleshooting
 ---------------

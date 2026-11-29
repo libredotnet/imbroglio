@@ -75,7 +75,7 @@ string result = StringParserService.Parse ("Copyright (c) ${year} ${name)", valu
 // The result will be: "Copyright (c) 2010 Novell Inc"
 ```
 
-This service is explained in detail in the [String Parser Service article](/developers/articles/the-string-parser-service/).
+This service is explained in detail in the [String Parser Service article](/imbroglio/developers/articles/the-string-parser-service/).
 
 ### Execution of Processes and External Commands
 
@@ -171,7 +171,7 @@ The `Imbroglio.Core.ProgressMonitoring` and `Imbroglio.Core.Gui.ProgressMonitori
 
 Imbroglio provides a data serializer which can be used by add-ins to serialize data to files. This serializer is also used by the project service to read and write projects and solutions. This API is available in the `Imbroglio.Core.Serialization` namespace.
 
-See [Using The Data Serializer](/developers/articles/using-the-data-serializer/) for more information.
+See [Using The Data Serializer](/imbroglio/developers/articles/using-the-data-serializer/) for more information.
 
 ### Integration with the Desktop
 

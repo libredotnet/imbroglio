@@ -56,7 +56,7 @@ If you do install Imbroglio, it is best to run the current version uninstalled, 
 
 ### Working on Imbroglio
 
-Before hacking on Imbroglio, don't be afraid to ask questions on [Imbroglio chat](https://www.mono-project.com/community/help/chat/). People will be able to give you pointer about where to start and how best to approach the problems you are trying to solve. There are also number of [Articles](/developers/articles/) on the Imbroglio architecture and on implementing addins.
+Before hacking on Imbroglio, don't be afraid to ask questions on [Imbroglio chat](https://www.mono-project.com/community/help/chat/). People will be able to give you pointer about where to start and how best to approach the problems you are trying to solve. There are also number of [Articles](/imbroglio/developers/articles/) on the Imbroglio architecture and on implementing addins.
 
 The Imbroglio solution can be opened from Imbroglio, and builds can be preformed from within Imbroglio. Indeed, some parts of the build (such as Stetic code generation) must be performed within MD. However, the modified Imbroglio must be run from a terminal with
 
@@ -64,7 +64,7 @@ The Imbroglio solution can be opened from Imbroglio, and builds can be preformed
 make run
 ```
 
-You should follow our [contribution rules](/developers/#contribute), for code style and licensing.
+You should follow our [contribution rules](/imbroglio/developers/#contribute), for code style and licensing.
 
 After you have made your changes, commit them with a descriptive message and open a pull request on GitHub.
 

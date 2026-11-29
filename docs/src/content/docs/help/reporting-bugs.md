@@ -21,7 +21,7 @@ Imbroglio outputs logging information that can be useful in tracking down proble
 
 The log output is also logged to files and/or the terminal, though the location of this information depends on the platform and on how Imbroglio is run.
 
-Logging can be controlled using several [environment variables](/developers/articles/environment-variables/#logging). For more information see the article on [logging](/developers/articles/logging/).
+Logging can be controlled using several [environment variables](/imbroglio/developers/articles/environment-variables/#logging). For more information see the article on [logging](/imbroglio/developers/articles/logging/).
 
 #### Linux Launch Script
 

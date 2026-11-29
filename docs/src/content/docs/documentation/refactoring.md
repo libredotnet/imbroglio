@@ -73,4 +73,4 @@ You can edit the refactoring key bindings from the option menu of Imbroglio Pref
 
 There are many other Refactoring tools and of course there is a way to write your own Refactorings but for more information check this article:
 
-[https://www.Imbroglio.com/developers/articles/refactoring/](/developers/articles/refactoring/)
+[https://www.Imbroglio.com/developers/articles/refactoring/](/imbroglio/developers/articles/refactoring/)

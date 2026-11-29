@@ -17,7 +17,7 @@ Imbroglio requires the following packages (or newer versions):
 -   cmake
 -   libssh2
 
-You can build them from [git](http://github.com/libredotnet/imbroglio), [source releases](http://download.mono-project.com/sources/) or, even easier, simply install the [pre-built packages](/download/) appropriate for your platform.
+You can build them from [git](http://github.com/libredotnet/imbroglio), [source releases](http://download.mono-project.com/sources/) or, even easier, simply install the [pre-built packages](/imbroglio/download/) appropriate for your platform.
 
 **We strongly recommend you install everything from packages if possible.** If not, you should use a [Parallel Mono Environment](https://www.mono-project.com/Parallel_Mono_Environments). Do not install anything to `/usr` or `/usr/local` unless you completely understand the implications of doing so.
 
@@ -53,7 +53,7 @@ to run it without installing it. It is a good idea to keep separate copies for u
 
 ### Building from Tarballs
 
-Imbroglio is split in several tarballs: one for the main application, and one for each optional add-in. You can get the tarballs from the [Download](/download/) page.
+Imbroglio is split in several tarballs: one for the main application, and one for each optional add-in. You can get the tarballs from the [Download](/imbroglio/download/) page.
 
 First of all you have to configure and install the main tarball:
 
@@ -68,7 +68,7 @@ After this, you can build and install any of the additional tarballs using the s
 macOS
 -----
 
-Building Imbroglio from source on the Mac is straightforward when the latest **Mono SDK** package is installed. In general, the instructions in [Development:Getting Started](/developers/articles/development-getting-started/) can be applied directly to building MD on macOS. However, there are a few caveats, so this page explains the Mac build process in more detail.
+Building Imbroglio from source on the Mac is straightforward when the latest **Mono SDK** package is installed. In general, the instructions in [Development:Getting Started](/imbroglio/developers/articles/development-getting-started/) can be applied directly to building MD on macOS. However, there are a few caveats, so this page explains the Mac build process in more detail.
 
 ### Building using Makefiles
 

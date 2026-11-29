@@ -15,7 +15,7 @@ template: splash
 
 ![NUnit Add-in](/imbroglio/images/202-ss-nunit.png "NUnit Add-in")
 
-#### MonoQuery add-in
+#### Database query add-in
 
 ![Database Add-in](/imbroglio/images/204-ss-database.png "Database Add-in") -->
 

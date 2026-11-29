@@ -27,7 +27,7 @@ title: Tips
 -   You can *refresh your project file* list by right-clicking on the project name, and selecting 'Display Options -\> Refresh'. This can be particularly useful if you use the Version Control Addin and you update or commit files externally and need to refresh their updated status inside Imbroglio.
 -   Add a *packaging project* to your solution to package the output of other projects for distribution.
 -   *Makefile integration* can be used to synchronize file lists and references to variables in Makefiles, and can invoke Makefile targets to perform builds.
--   In the *C# compiler options*, defines should be separated by commas e.g. VERBOSE,MONO,ETC.
+-   In the *C# compiler options*, defines should be separated by commas e.g. VERBOSE,DOTNET,ETC.
 -   If you get any 'Type not found' *compilation errors*, you may be missing a reference to a common assembly such as System or System.Xml. Edit your project's referenced assemblies by right-clicking on the 'References' folder in the Solution Pad and selecting 'Edit references'.
 
 #### **ASP.NET Projects:**
@@ -60,5 +60,5 @@ title: Tips
 -   If you have the *sshfs FUSE filesystem* installed, the Web Deploy dialog can be used to deploy your ASP.NET project to a remote server over SSH.
 -   Additional *add-ins may be available* from Imbroglio's online add-in repositories, providing new or updated functionality. To install them, go to 'Tools -\> Add-in Manager', and click 'Install Add-ins'.
 -   The *Subversion integration* makes source control very easy. If not convinced, investigate the ChangeLog integration.
--   When writing applications *that may be used on other platforms* such as Windows, be aware of differences in the path separators and casing of filenames. Detailed guidelines for cross-platform development are available at [Guidelines:Application Portability](https://www.mono-project.com/Guidelines:Application_Portability)
+-   When writing applications *that may be used on other platforms* such as Windows, be aware of differences in the path separators and casing of filenames. Detailed guidelines for cross-platform development are available at [application portability guidelines](https://dotnet.microsoft.com/)
 -   For a faster startup, *disable unneeded add-ins* using the Addin Manager.

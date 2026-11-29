@@ -9,19 +9,19 @@ Linux
 
 Imbroglio requires the following packages (or newer versions):
 
--   Mono 5.10
--   Mono.Addins 0.6
+-   .NET 10+ SDK
+-   add-in engine
 -   Gtk# 2.12.45
--   monodoc 1.0
+-   documentation browser
 -   F# (`fsharpc` program)
 -   cmake
 -   libssh2
 
-You can build them from [git](http://github.com/libredotnet/imbroglio), [source releases](http://download.mono-project.com/sources/) or, even easier, simply install the [pre-built packages](/imbroglio/download/) appropriate for your platform.
+You can build them from [git](http://github.com/libredotnet/imbroglio), [source releases](https://github.com/libredotnet/imbroglio/releases) or, even easier, simply install the [pre-built packages](/imbroglio/download/) appropriate for your platform.
 
-**We strongly recommend you install everything from packages if possible.** If not, you should use a [Parallel Mono Environment](https://www.mono-project.com/Parallel_Mono_Environments). Do not install anything to `/usr` or `/usr/local` unless you completely understand the implications of doing so.
+**We strongly recommend you install everything from packages if possible.** If not, you should use side-by-side .NET SDK installations. Do not install anything to `/usr` or `/usr/local` unless you completely understand the implications of doing so.
 
-Note that if your distro has sufficiently up-to-date Gtk# or Mono.Addins packages, you can configure a parallel Mono environment to use them instead of building them from source. See the section on `MONO_GAC_PREFIX` in the Parallel Mono Environment guide.
+Note that if your distro has sufficiently up-to-date UI or add-in packages, you can use side-by-side .NET SDK installations to use them instead of building them from source. See the .NET SDK documentation for assembly resolution settings.
 
 ### Building from Git
 
@@ -68,7 +68,7 @@ After this, you can build and install any of the additional tarballs using the s
 macOS
 -----
 
-Building Imbroglio from source on the Mac is straightforward when the latest **Mono SDK** package is installed. In general, the instructions in [Development:Getting Started](/imbroglio/developers/articles/development-getting-started/) can be applied directly to building MD on macOS. However, there are a few caveats, so this page explains the Mac build process in more detail.
+Building Imbroglio from source on the Mac is straightforward when the latest **.NET 10+ SDK** package is installed. In general, the instructions in [Development:Getting Started](/imbroglio/developers/articles/development-getting-started/) can be applied directly to building MD on macOS. However, there are a few caveats, so this page explains the Mac build process in more detail.
 
 ### Building using Makefiles
 
@@ -76,11 +76,11 @@ Building Imbroglio from source on the Mac is straightforward when the latest **M
 
 First you will need Xcode installed. If you have Xcode 4.3 or later, you will need to then install the Xcode Commandline tool from Xcode preferences, and install `autoconf` and `automake` from [brew](http://mxcl.github.com/homebrew/).
 
-**NOTE: Please ensure that you have the very latest Mono MDK.**
+**NOTE: Please ensure that you have the latest .NET 10+ SDK.**
 
 Check out MD, configure using the Mac profile:
 
-    git clone https://github.com/mono/Imbroglio.git
+    git clone https://github.com/libredotnet/imbroglio.git
     pushd Imbroglio
     ./configure --profile=mac
     make
@@ -94,13 +94,13 @@ Check out MD, configure using the Mac profile:
 
 1. Tell aclocal where to find the pkgconfig M4 macro (pkg.m4), e.g.
 
-       export ACLOCAL_FLAGS="-I /Library/Frameworks/Mono.framework/Versions/Current/share/aclocal"
+       export ACLOCAL_FLAGS="-I /usr/local/share/dotnet/share/aclocal"
 
    Comment: this did not appear necessary
 
 2. Add the GTK+ libraries' location to the Mac dynamic loader path:
 
-       export DYLD_FALLBACK_LIBRARY_PATH=/Library/Frameworks/Mono.framework/Versions/Current/lib:/lib:/usr/lib
+       export DYLD_FALLBACK_LIBRARY_PATH=/usr/local/share/dotnet/lib:/lib:/usr/lib
 
    Comment: this did not appear necessary
 
@@ -138,12 +138,12 @@ Loading the full Imbroglio.mdw workspace and building the addin solutions from e
 
 ### TL;DR - Getting a MD Master App Bundle
 
-Install the latest Mono MDK (2.10.6 at the time of writing) and git. Then run the following commands
+Install the .NET 10+ SDK and git. Then run the following commands
 
-    export PATH="/Library/Frameworks/Mono.framework/Versions/Current/bin:$PATH"
-    export ACLOCAL_FLAGS="-I /Library/Frameworks/Mono.framework/Versions/Current/share/aclocal"
-    export DYLD_FALLBACK_LIBRARY_PATH=/Library/Frameworks/Mono.framework/Versions/Current/lib:/lib:/usr/lib
-    git clone https://github.com/mono/Imbroglio.git
+    export PATH="/usr/local/share/dotnet/bin:$PATH"
+    export ACLOCAL_FLAGS="-I /usr/local/share/dotnet/share/aclocal"
+    export DYLD_FALLBACK_LIBRARY_PATH=/usr/local/share/dotnet/lib:/lib:/usr/lib
+    git clone https://github.com/libredotnet/imbroglio.git
     cd Imbroglio
     ./configure --profile=mac
     make
@@ -163,15 +163,15 @@ Windows
 -   Install Visual Studio 2017 with the .NET Desktop and .NET Core workloads and the F# optional component (note, F# is disabled by default so need to enable it in the VS installer).
 -   Install Git for Windows (from [here](https://git-for-windows.github.io))
 -   Make sure you have .NET Framework 4.7.1 Reference Assemblies ([4.7.1 Targeting Pack](https://www.microsoft.com/en-us/download/details.aspx?id=56119))
--   Install Gtk# ([installer](https://www.mono-project.com/download/#download-win)). Direct link: [gtk-sharp-2.12.45.msi](https://xamarin.azureedge.net/GTKforWindows/Windows/gtk-sharp-2.12.45.msi)
--   Install the Mono libraries package ([installer](https://files.xamarin.com/~jeremie/MonoLibraries.msi))
+-   Install the desktop UI toolkit ([installer](https://dotnet.microsoft.com/)). Direct link: [gtk-sharp-2.12.45.msi](https://xamarin.azureedge.net/GTKforWindows/Windows/gtk-sharp-2.12.45.msi)
+-   Install the .NET libraries package
 -   Install GNU Gettext tools (from [here](http://gnuwin32.sourceforge.net/packages/gettext.htm))
 
 ### Building using Visual Studio or Imbroglio
 
 You need at least Visual Studio 2017 or Imbroglio 7.1  
 
--   `git clone https://github.com/mono/Imbroglio --recursive -j8`
+-   `git clone https://github.com/libredotnet/imbroglio --recursive -j8`
 -   Open `main/Main.sln`.
 -   Select the **DebugWin32** configuration and **Any CPU** platform (this is important!).
 -   Build the solution.

@@ -25,7 +25,7 @@ The following matrix shows which features are available for each platform. Imbro
 | Database Explorer        | <span style="color: #008000;">Yes</span> | <span style="color: #008000;">Yes</span>  | <span style="color: #e50000;">No</span>   |
 | NUnit add-in             | <span style="color: #008000;">Yes</span> | <span style="color: #008000;">Yes</span>  | <span style="color: #008000;">Yes</span>  |
 | Subversion add-in        | <span style="color: #008000;">Yes</span> | <span style="color: #008000;">Yes</span>  | <span style="color: #008000;">Yes</span>  |
-| Help Browser (Monodoc)   | <span style="color: #008000;">Yes</span> | <span style="color: #008000;">Yes</span>  | <span style="color: #008000;">Yes</span>  |
+| Help Browser (.NET docs)   | <span style="color: #008000;">Yes</span> | <span style="color: #008000;">Yes</span>  | <span style="color: #008000;">Yes</span>  |
 | Debugging (managed)      | <span style="color: #008000;">Yes</span> | <span style="color: #008000;">Yes</span>  | <span style="color: #008000;">Yes</span>  |
 | ASP.NET Debugging        | <span style="color: #008000;">Yes</span> | <span style="color: #008000;">Yes</span>  | <span style="color: #008000;">Yes </span> |
 
@@ -111,7 +111,7 @@ Project Management
 
 #### Building
 
--   Support for 1.1, 2.0 and Moonlight Mono runtimes (Project/Options/General/Runtime Options).
+-   Support for .NET 10+ runtimes (Project/Options/General/Runtime Options).
 -   Support for multiple build configurations.
 -   Builds required project dependencies.
 -   Clean and Rebuild commands.
@@ -375,7 +375,7 @@ Documentation
 -------------
 
 -   Context sensitive help
--   Class documentation browser based on Monodoc
+-   Class documentation browser
 
 Add-in Management
 -----------------
@@ -383,7 +383,7 @@ Add-in Management
 -   Installation of add-in from on-line repositories.
 -   Enable/disable add-ins.
 -   Command line tool for managing add-ins: 'mdtool setup' and 'mdtool gsetup'.
--   Based on Mono.Addins.
+-   Based on the add-in engine.
 
 Project Templates
 -----------------

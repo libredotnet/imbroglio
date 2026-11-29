@@ -13,9 +13,9 @@ Imbroglio was originally a port of the [SharpDevelop IDE](http://www.icsharpcode
 
 There are numerous goals that Imbroglio hopes to achieve. Some of these are:
 
--   To create a best of breed development environment for Unix systems for Mono.
+-   To create a best of breed development environment for Unix systems for .NET 10+.
 -   Since it's written in Gtk#, and we like Gtk# and we get good support from Gtk#, most likely it will add functionality to improve the Gtk# experience.
--   We integrate the tools we have been building so far, so things like MonoDoc, NUnit-Gtk and the debugger target Imbroglio.
+-   We integrate the tools we have been building so far, so things like .NET 10+ documentation browser, NUnit-Gtk and the debugger target Imbroglio.
 
 ### Under which license is Imbroglio available?
 
@@ -23,9 +23,9 @@ The Imbroglio Core is licensed under the [LGPLv2](http://www.gnu.org/licenses/lg
 
 ### Why another IDE for GNOME?
 
-A unique platform like Mono deserves a unique IDE like Imbroglio that can take full advantage of the framework capabilities. Features like code completion, integrated unit testing, class browser, etc. would be much more difficult to implement for example in a C based IDE.
+A unique platform like .NET 10+ deserves a unique IDE like Imbroglio that can take full advantage of the framework capabilities. Features like code completion, integrated unit testing, class browser, etc. would be much more difficult to implement for example in a C based IDE.
 
-The Mono platform also provides some features that are ideal for the development of an IDE. Thanks to Mono, Imbroglio offers:
+The .NET 10+ platform also provides some features that are ideal for the development of an IDE. Thanks to .NET 10+, Imbroglio offers:
 
 -   a fully object oriented API
 -   a very powerful add-in engine (based on the reflection capabilities of the framework, and which takes advantage of the portability of .NET assemblies)
@@ -39,7 +39,7 @@ Imbroglio 0.10 and later has an integrated GUI designer based on [Stetic](http:/
 
 ### Does Imbroglio work on Windows?
 
-Yes. Imbroglio can be run on Windows, and can build, run and debug apps with either Mono or .NET. A Windows installer for Imbroglio is available in the [Download](/imbroglio/download/) page.
+Yes. Imbroglio can be run on Windows, and can build, run and debug apps with .NET 10+. A Windows installer for Imbroglio is available in the [Download](/imbroglio/download/) page.
 
 ### Does Imbroglio work on macOS?
 
@@ -84,13 +84,13 @@ The binary Linux installer is not supported anymore. Please install Imbroglio us
 
 ### Imbroglio fails to start with the error message: Unix transport error
 
-This is due to a bad interaction between Mono 1.1.13 and Boo.
+This is due to a bad interaction between the old runtime and Boo.
 
 To fix this problem, you have three options:
 
 -   Upgrade Boo to 0.7.5, or
 -   Uninstall the boo add-in, by running "mdtool gsetup", or
--   Upgrade Mono to 1.1.14 or upper
+-   Upgrade to .NET 10+
 
 This is the stack trace:
 
@@ -120,7 +120,7 @@ If that outputs something, then glipper is active and should be disabled.
 
 ### Enabling the NUnit Add-in
 
-The NUnit add-in requires mono 1.1.9+. This is do to some cross-appdomain bug fixes. Debian users currently also have another particular problem in that NUnit packages are separated from Mono, and do not include the proper pkg-config files.
+The NUnit add-in requires .NET 10+. This is do to some cross-appdomain bug fixes. Debian users currently also have another particular problem in that NUnit packages are separated from .NET 10+, and do not include the proper pkg-config files.
 
 Configure Imbroglio with the following command.
 

@@ -8,11 +8,11 @@ If you're on macOS you can also try @dvdsgl's one step install: [https://github.
 
 ### Setting up an Environment
 
-Imbroglio doesn't require the very latest version of Mono, and we specifically depend on GTK+ features no later that GTK+ 2.8. That said, using a recent release of Mono and Gtk# is likely to improve reliability and performance.
+Imbroglio targets .NET 10+ and no longer depends on the old GTK+ 2.8 baseline. Using the current .NET SDK improves reliability and performance.
 
-**It is strongly recommended to use a packaged release of Mono** for your distribution, as it is very easy to mix up conflicting Mono versions if installing from source. If you must install Mono from source, set up a [Parallel Mono Environment](https://www.mono-project.com/Parallel_Mono_Environments).
+**It is strongly recommended to install the .NET 10+ SDK with your package manager or the official installer.** Avoid mixing conflicting SDK versions in one environment.
 
-Make sure you have git installed, and check Imbroglio out from [GitHub](https://github.com/mono/Imbroglio).
+Make sure you have git installed, and check Imbroglio out from [GitHub](https://github.com/libredotnet/imbroglio).
 
 ### Building and Installing
 
@@ -56,7 +56,7 @@ If you do install Imbroglio, it is best to run the current version uninstalled, 
 
 ### Working on Imbroglio
 
-Before hacking on Imbroglio, don't be afraid to ask questions on [Imbroglio chat](https://www.mono-project.com/community/help/chat/). People will be able to give you pointer about where to start and how best to approach the problems you are trying to solve. There are also number of [Articles](/imbroglio/developers/articles/) on the Imbroglio architecture and on implementing addins.
+Before hacking on Imbroglio, don't be afraid to ask questions on [.NET community chat](https://dotnet.microsoft.com/). People will be able to give you pointer about where to start and how best to approach the problems you are trying to solve. There are also number of [Articles](/imbroglio/developers/articles/) on the Imbroglio architecture and on implementing addins.
 
 The Imbroglio solution can be opened from Imbroglio, and builds can be preformed from within Imbroglio. Indeed, some parts of the build (such as Stetic code generation) must be performed within MD. However, the modified Imbroglio must be run from a terminal with
 

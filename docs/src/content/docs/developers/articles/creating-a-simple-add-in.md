@@ -9,7 +9,7 @@ Introduction
 
 The Imbroglio addin architecture is designed to allow you to extend any part of Imbroglio, for example supporting a new language or version control system, or custom source editing commands. This walkthrough will take you through the basics of writing addins, by describing the creating of a simple addin that adds a command to insert the current date into the source editor.
 
-Imbroglio is built around the concept of an extension tree. An addin is a set of extensions that plug into extension points defined in other addins, and can also define new extension points for other addins to extend. The whole of Imbroglio is built this way, so there are many extension points available, and the core ones are described in the Extension Point Reference. Imbroglio uses the [Mono.Addins](https://www.mono-project.com/Mono.Addins) addin engine, so for advanced addin questions, refer to the [Mono.Addins Reference Manual](https://www.mono-project.com/Mono.Addins_Reference_Manual). You can also use Mono.Addins in your own applications.
+Imbroglio is built around the concept of an extension tree. An addin is a set of extensions that plug into extension points defined in other addins, and can also define new extension points for other addins to extend. The whole of Imbroglio is built this way, so there are many extension points available, and the core ones are described in the Extension Point Reference. Imbroglio uses its built-in add-in engine, so for advanced add-in questions, refer to the add-in reference. You can also use the add-in engine in your own applications.
 
 Creating the Addin
 ------------------
@@ -131,7 +131,7 @@ So the Command element now looks like this:
 </Extension>
 ```
 
-The project already references the Imbroglio.Ide addin. If you look at the project's references, you will see  references to Imbroglio.Ide.dll and Mono.TextEditor.dll. The "assembly version" of these assemblies may be a little older than the actual addins - this is simply to enable newer Imbroglio versions to load assemblies of addins that were built against older versions of Imbroglio, if permitted by the addin manifest's dependencies. When you add more functionality to your addin, you may need to reference additional libraries such as Imbroglio.Core.dll and gtk-sharp.dll.
+The project already references the Imbroglio.Ide addin. If you look at the project's references, you will see  references to Imbroglio.Ide.dll and the text editor assembly. The "assembly version" of these assemblies may be a little older than the actual addins - this is simply to enable newer Imbroglio versions to load assemblies of addins that were built against older versions of Imbroglio, if permitted by the addin manifest's dependencies. When you add more functionality to your addin, you may need to reference additional libraries such as Imbroglio.Core.dll and gtk-sharp.dll.
 
 Add a new class to the project with the name we assigned as the command's default handler. It doesn't need to be public.
 

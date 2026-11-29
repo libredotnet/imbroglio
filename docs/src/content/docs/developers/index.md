@@ -26,7 +26,7 @@ Patches have to be submitted by using the Pull Request mechanism that GitHub pro
 2.  Make and commit your changes in your forked repository.
 3.  In the main page of your forked repository, click on the Pull Request command.
 4.  In the Pull Request dialog, enter a descriptive comment of the change and add a recipient. You can use following users as recipients:
-    -   mhutch: ASP.NET, Mac port, MonoTouch, Moonlight, MonoMac, XML, T4
+    -   mhutch: ASP.NET, macOS port, .NET for iOS, .NET for macOS, XML, T4
     -   mkrueger: Text editor, C#, refactoring operations
     -   slluis: everything else
 
@@ -49,7 +49,7 @@ There are a few rules to follow when committing code:
 
 ### Coding Guidelines
 
-New code written for Imbroglio should follow the generic [Mono Coding Guidelines](https://www.mono-project.com/Coding_Guidelines), with the following exceptions:
+New code written for Imbroglio should follow the generic [.NET coding guidelines](https://dotnet.microsoft.com/), with the following exceptions:
 
 -   Use camelCase for field names.
 -   Code must be indented using tabs, not spaces, and tabs have a width equal to 4 spaces.
@@ -77,7 +77,7 @@ Although addins that do not follow these rules cannot be accepted into the Imbro
 ### Working on the Website
 
 We are always looking for help with development of the Imbroglio website. If you're interested, please check out the
-website's [GitHub repository.](https://github.com/mono/md-website) Currently, we are looking for support with
+website's [GitHub repository.](https://github.com/libredotnet/imbroglio/tree/main/docs) Currently, we are looking for support with
 the following:
 
 -   Tutorials

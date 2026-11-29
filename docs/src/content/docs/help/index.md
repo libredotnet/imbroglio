@@ -7,10 +7,10 @@ title: Help and Contact
 If you need help building, running, or troubleshooting a problem with Imbroglio or related components, you can:
 
 -   check the [troubleshooting section](/imbroglio/help/faq/#troubleshooting) in the FAQ.
--   join us in **\#Imbroglio** on [GIMPnet](http://www.gimp.org/irc.html) IRC or at [Gitter](https://gitter.im/mono/Imbroglio).
+-   join us in **\#Imbroglio** on [GIMPnet](http://www.gimp.org/irc.html) IRC or at [Gitter](https://gitter.im/libredotnet/imbroglio).
 -   subscribe to the [Imbroglio Mailing List](http://lists.ximian.com/mailman/listinfo/Imbroglio-list).
 
-For general help about the Mono framework, take a look at the [Mono website](https://www.mono-project.com).
+For general help about .NET 10+, take a look at the [.NET website](https://dotnet.microsoft.com/).
 
 ### Reporting Bugs
 

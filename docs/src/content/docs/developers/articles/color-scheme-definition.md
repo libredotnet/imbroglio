@@ -64,4 +64,4 @@ The syntax highlighting engine takes the parent color, if a child color is reque
 
 This is exactly the same as the definitions above.
 
-For a recent list of all color names refer the OblivionStyle.xml from the Mono.TextEditor project.
+For a recent list of all color names refer the OblivionStyle.xml from the text editor component.

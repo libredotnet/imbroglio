@@ -20,7 +20,7 @@ When the reference is updated, it must be merged into the language catalogs, so 
 
 Gettext translates string values by looking them up in a catalog. In order to use Gettext, you must initialize it with the catalog name and location.
 
-First add a reference to the **Mono.Posix** assembly, which implements the Mono Gettext support. To do this, right click the project's *References* in the **Solution Pad** and select *Edit References*. Select Mono.Posix and, click the Add button, then click Ok.
+First add a reference to the system POSIX assembly, which provides gettext support. To do this, right click the project's *References* in the **Solution Pad** and select *Edit References*. Select the POSIX assembly and click the Add button, then click Ok.
 
 ![Reference.png](/imbroglio/images/297-Reference.png)
 

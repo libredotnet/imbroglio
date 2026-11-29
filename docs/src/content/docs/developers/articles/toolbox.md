@@ -41,8 +41,8 @@ Nodes expose a description, category, name, and icon. Of particular interest are
 There are several useful variants already implemented:
 
 -   TextToolboxNode: Represents a snippet of text.
--   TypeToolboxNode: Represents a Mono/.NET type.
--   ToolboxItemToolboxNode: Wraps a Mono/.NET *System.Drawing.Design.ToolboxItem* or subclass.
+-   TypeToolboxNode: Represents a .NET 10+ type.
+-   ToolboxItemToolboxNode: Wraps a .NET 10+ *System.Drawing.Design.ToolboxItem* or subclass.
 
 The *ITextToolboxNode* interface can be implemented on any toolbox node to make it visible to the text editor. This allows creating, for example, designer toolbox items that can also emit text. It has the following members:
 
@@ -69,7 +69,7 @@ The interface *Imbroglio.DesignerSupport.Toolbox.ICustomFilteringToolboxConsumer
 
 The toolbox contains a store of all loaded toolbox nodes, and when the active toolbox consumer changes, it uses filters to generate a set of nodes for that consumer.
 
-Each toolbox node contains a collection of .NEt/Mono ToolboxFilter attributes. In the case of nodes that are generated from .NET/Mono types, these attributes are extracted from the type; they can be applied multiple times to the type. The filter contains a string and a ToolboxItemFilterType.{Require, Prevent, Allow, Custom} value. These filters are compared between the node and the consumer. The item will be shown if the following rules hold:
+Each toolbox node contains a collection of .NET 10+ ToolboxFilter attributes. In the case of nodes that are generated from .NET 10+ types, these attributes are extracted from the type; they can be applied multiple times to the type. The filter contains a string and a ToolboxItemFilterType.{Require, Prevent, Allow, Custom} value. These filters are compared between the node and the consumer. The item will be shown if the following rules hold:
 
 -   If one Requires a string, the other must either Require or Allow that string.
 -   If one Prevents a string, the other must not Require or Allow the string
@@ -91,4 +91,4 @@ In addition, a toolbox consumer can use *ICustomFilteringToolboxConsumer* to ove
 
 ##### ToolboxItem Loader
 
-A generic toolbox loader that scans .NET/Mono assemblies out-of-process for the System.ComponentModel.ToolboxItemAttribute. It should provide a further extension point that can be used to define how the attributes are treated when they are encountered. By unifying the ToolboxItemAttribute-based loaders, the scanning time for multiple loaders will be greatly reduced.
+A generic toolbox loader that scans .NET 10+ assemblies out-of-process for the System.ComponentModel.ToolboxItemAttribute. It should provide a further extension point that can be used to define how the attributes are treated when they are encountered. By unifying the ToolboxItemAttribute-based loaders, the scanning time for multiple loaders will be greatly reduced.

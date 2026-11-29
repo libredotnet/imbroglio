@@ -20,7 +20,7 @@ Core Services
 
 ### Add-in Engine
 
-The add-in engine API is explained in detail in the [Mono.Addins Reference Manual](https://www.mono-project.com/Mono.Addins_Reference_Manual).
+The add-in engine API is explained in detail in the add-in reference.
 
 ### Information about installed assemblies, frameworks and runtimes
 
@@ -43,13 +43,13 @@ Here are some classes you can use:
 
 ### Localization
 
-Add-ins must use add-in localizers for translating strings in the code. See the [Getting Localized Strings](https://www.mono-project.com/Mono.Addins_Reference_Manual#Getting_Localized_Strings) of the Mono.Addins [reference manual](https://www.mono-project.com/Mono.Addins_Reference_Manual) to learn how to do it.
+Add-ins must use add-in localizers for translating strings in the code. See the add-in localization reference to learn how to do it.
 
 The class `Imbroglio.Core.GettextCatalog` can be used to get translated strings in the main IDE solution.
 
 |------------------------------------------------------------------------------------------|----------------------------------------------------------------------------|
 | <span style="font-size: smaller;">*Imbroglio.Core*</span> **GettextCatalog**           | This class can be used to get translated strings in the main IDE solution. |
-| <span style="font-size: smaller;">*Mono.Addins*</span> **AddinManager.CurrentLocalizer** | To be used in add-ins to get translated strings.                           |
+| <span style="font-size: smaller;">*add-in engine*</span> **AddinManager.CurrentLocalizer** | To be used in add-ins to get translated strings.                           |
 
 ### Logging
 
@@ -87,13 +87,13 @@ ProcessService has many overloads of the method **StartProcess** which allows ru
 
 #### Running a managed process
 
-To execute an assembly, instead of starting a "mono" process, the best option is to use the **TargetRuntime.ExecuteAssembly** method. For example:
+To execute an assembly, instead of starting a separate runtime process, the best option is to use the **TargetRuntime.ExecuteAssembly** method. For example:
 
 ``` csharp
 Runtime.SystemAssemblyService.CurrentRuntime.ExecuteAssembly ("someAssembly.exe", "some args");
 ```
 
-This method allows running an assembly using a specific runtime, and will work both for Mono and MS.NET runtimes.
+This method allows running an assembly using a specific runtime, and will work on .NET 10+ runtimes.
 
 #### Creating an object running outside the main Imbroglio process
 

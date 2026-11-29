@@ -5,7 +5,7 @@ title: Documentation
 The following articles have been written by members of the Imbroglio community. New articles are greatly appreciated!
 
 :::note
-Our website is open source on [GitHub](https://github.com/mono/md-website). If you find errors or think a page could be improved, just click the "Edit page on GitHub" link beneath the page title. See [contributing to the website](https://github.com/mono/md-website#contributing-to-the-website) for more details.
+Our website is open source on [GitHub](https://github.com/libredotnet/imbroglio/tree/main/docs). If you find errors or think a page could be improved, just click the "Edit page on GitHub" link beneath the page title. See [contributing to the website](https://github.com/libredotnet/imbroglio/tree/main/docs) for more details.
 :::
 
 Basics

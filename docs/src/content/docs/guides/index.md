@@ -10,7 +10,7 @@ Imbroglio is a cross-platform IDE for C#, F#, VB.NET, PascalABC.NET and more. Th
 Get the latest release from the [Download page](/imbroglio/download/). Choose the package for Linux, macOS, or Windows and follow the platform notes there.
 
 :::note
-Imbroglio runs on Mono. Install the Mono runtime and SDK before launching the IDE.
+Imbroglio runs on .NET 10+. Install the .NET 10+ runtime and SDK before launching the IDE.
 :::
 
 ## 2. Launch Imbroglio

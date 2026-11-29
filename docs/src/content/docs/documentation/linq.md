@@ -5,7 +5,7 @@ title: Linq to Sql
 Sql Metal Integration
 ---------------------
 
-*Currently only available on svn version  with mono 2.6.x*
+*Currently only available with .NET 10+*
 
 Imbroglio [Database Addin](/imbroglio/documentation/database-addin/) implements SqlMetal integration. The responsive addin for this integration is Imbroglio.Database.CodeGenerator:
 

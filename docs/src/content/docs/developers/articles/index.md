@@ -5,7 +5,7 @@ title: Articles
 The following articles have been written by members of the Imbroglio community. New articles are greatly appreciated!
 
 :::note
-Our website is open source on [GitHub](https://github.com/mono/md-website). If you find errors or think a page could be improved, just click the "Edit page on GitHub" link beneath the page title. See [contributing to the website](https://github.com/mono/md-website#contributing-to-the-website) for more details.
+Our website is open source on [GitHub](https://github.com/libredotnet/imbroglio/tree/main/docs). If you find errors or think a page could be improved, just click the "Edit page on GitHub" link beneath the page title. See [contributing to the website](https://github.com/libredotnet/imbroglio/tree/main/docs) for more details.
 :::
 
 Building Imbroglio
@@ -44,11 +44,11 @@ This article explains how to create a syntax highlighting mode for a new file ty
 [Publishing an Add-in](/imbroglio/developers/articles/publishing-an-addin/)<br/>
 This article explains how to publish an add-in to make it available to Imbroglio users.
 
-[Introduction to Mono.Addins](https://www.mono-project.com/Introduction_to_Mono.Addins)<br/>
-This article explains the library basics and some examples. Mono.Addins is the add-in engine used by Imbroglio.
+[Introduction to the add-in engine](https://dotnet.microsoft.com/)<br/>
+This article explains the library basics and some examples. The add-in engine is used by Imbroglio.
 
-[Mono.Addins Reference Manual](https://www.mono-project.com/Mono.Addins_Reference_Manual)<br/>
-An in-depth explanation of all Mono.Addins features. Mono.Addins is the add-in engine used by Imbroglio.
+[Add-in engine reference](https://dotnet.microsoft.com/)<br/>
+An in-depth explanation of all add-in features. The add-in engine is used by Imbroglio.
 
 Imbroglio API
 ---------------

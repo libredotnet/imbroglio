@@ -34,7 +34,7 @@ Edit the Default.aspx file, and between the *form* tags, add an ASP button and l
 </form>
 ```
 
-Now run the application using the **Run** command in the toolbar or the **Project** menu, or by hitting **F5**. This compiles your application, runs it using Mono's *xsp* web server, and after a short delay loads it up in your default web browser. You can click the button that says "Click Me", and watch it post back to the server, but it doesn't do anything yet. Note that there 's also a **Stop** command to end your applicatio's execution, and commands to build individual projects or solutions without running them.
+Now run the application using the **Run** command in the toolbar or the **Project** menu, or by hitting **F5**. This compiles your application, runs it using the .NET 10+ web server, and after a short delay loads it up in your default web browser. You can click the button that says "Click Me", and watch it post back to the server, but it doesn't do anything yet. Note that there 's also a **Stop** command to end your applicatio's execution, and commands to build individual projects or solutions without running them.
 
 Adding some CodeBehind
 ----------------------
@@ -79,7 +79,7 @@ After targets have been configured, the project can be deployed using the **Proj
 Additional Tips
 ---------------
 
--   You can change the Mono runtime profile (1.1/2.0) that's used to build and run the project in the **Project Options**, accessible by right-clicking on the project in the Solution Pad. The option is in the **Runtime Options** panel.
+-   You can change the .NET target framework that's used to build and run the project in the **Project Options**, accessible by right-clicking on the project in the Solution Pad. The option is in the **Runtime Options** panel.
 -   A variety of options are available for configuring the xsp web server. These are also found in **Project Options**, in the **XSP Options** panel.
--   Mono's C# compiler for the 1.1 profile supports partial classes, unlike the .NET 1.1 C# compiler.
+-   The .NET 10+ C# compiler supports partial classes natively.
 -   Imbroglio automatically adds and removes entries in your web.config corresponding to your referenced libraries.

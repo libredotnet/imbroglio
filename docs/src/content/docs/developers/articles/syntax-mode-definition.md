@@ -7,7 +7,7 @@ Syntax Mode Definition
 
 The syntax modes in Imbroglio are defined using XML. These XMLs can be extended by:
 
--   Adding the xml file to the Mono.TextEditor assembly as resource
+-   Adding the XML file to the text editor assembly as a resource
 -   Letting an addin (for example language binding) add the xml file/resource via the addin tree (/Imbroglio/SourceEditor2/SyntaxModes)
 -   Put the xml file into the `~/.config/Imbroglio/syntaxmodes` directory, and Imbroglio will load it automatically (`C:\Users\$USER\AppData\Roaming\Imbroglio\syntaxmodes` on Windows Vista, and `C:\Documents and Settings\Users\$USER\Application Data\Imbroglio\syntaxmodes` on Windows XP). This is where files that you add via the GUI in the preferences dialog are copied.
 

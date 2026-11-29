@@ -4080,7 +4080,7 @@ Specifies a class that will be used to create an extension object.
 Imbroglio Source Editor
 -------------------------
 
-Provides a text editor for the Imbroglio based on Mono.TextEditor
+Provides a text editor for the Imbroglio based on the text editor component
 
 | Id                 | Namespace          | Version |
 |--------------------|--------------------|---------|
@@ -4181,7 +4181,7 @@ A template for color and syntax shemes.
 Imbroglio Source Editor 2
 ---------------------------
 
-Provides a text editor for the Imbroglio based on Mono.TextEditor
+Provides a text editor for the Imbroglio based on the text editor component
 
 | Id                 | Namespace          | Version |
 |--------------------|--------------------|---------|

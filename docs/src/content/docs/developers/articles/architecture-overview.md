@@ -35,7 +35,7 @@ The main extension points are:
 
 -   Applications: add-ins can register new applications which can be executed from the command line using the mdtool command.
 -   Services: Services are singleton objects which are created and initialized under demand.
--   Execution Handlers: these handlers are used by the project layer to make it possible to execute projects using different runtimes (mono, mint or whatever), and different contexts (debugger, profiler, etc).
+-   Execution Handlers: these handlers are used by the project layer to make it possible to execute projects using .NET 10+ runtimes, and different contexts (debugger, profiler, etc).
 
 #### Imbroglio.Core.Gui
 

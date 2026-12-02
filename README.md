@@ -78,7 +78,7 @@ Debugging
 ---------
 
 You can debug MonoDevelop using Visual Studio (on Windows or macOS) with the
-`main/Main.sln` solution. Use the `DebugWin32` configuration on Windows and the
+`Imbroglio.sln` solution. Use the `DebugWin32` configuration on Windows and the
 `DebugMac` configuration on macOS.
 
 Installing *(Optional)*
@@ -97,7 +97,7 @@ Packaging for OS X
 
 To package MonoDevelop for OS X in a convenient MonoDevelop.app
 file, just do this after MonoDevelop has finished building (with
-`make`): `cd main/build/MacOSX ; make app`.
+`make`): `cd build/MacOSX ; make app`.
 You can run MonoDevelop: `open MonoDevelop.app` or build dmg package: `./make-dmg-bundle.sh`
 
 Dependencies

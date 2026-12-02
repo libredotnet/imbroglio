@@ -118,7 +118,7 @@ To run MD, simply use<span style="font-size: 11px;">:</span>
 
 To build the app package, navigate to the macOS build directory:
 
-    cd main/build/MacOSX
+    cd build/MacOSX
 
 From here, build the Imbroglio.app using `make app`. You can then build the .dmg using the `./make-dmg-bundle.sh` script. To include addins from extras, manually copy their build directories into the Imbroglio.app directory, e.g.
 
@@ -130,7 +130,7 @@ When building Imbroglio using Imbroglio, be sure to select the Mac configuration
 
 #### Main
 
-Building main is straightforward. Open `main/Main.sln`, select the Mac configuration, and run the Build command. Note that *running* Imbroglio from within MD will currently only work if you export `DYLD_FALLBACK_LIBRARY_PATH` as described above.
+Building is straightforward. Open `Imbroglio.sln`, select the Mac configuration, and run the Build command. Note that *running* Imbroglio from within MD will currently only work if you export `DYLD_FALLBACK_LIBRARY_PATH` as described above.
 
 #### Extras
 
@@ -147,13 +147,13 @@ Install the .NET 10+ SDK and git. Then run the following commands
     cd Imbroglio
     ./configure --profile=mac
     make
-    cd main/build/MacOSX && make app && open Imbroglio.app
+    cd build/MacOSX && make app && open Imbroglio.app
 
 To update, run the following commands in the `Imbroglio` directory:
 
     git pull
     make
-    cd main/build/MacOSX && make app && open Imbroglio.app
+    cd build/MacOSX && make app && open Imbroglio.app
 
 Windows
 -------
@@ -172,7 +172,7 @@ Windows
 You need at least Visual Studio 2017 or Imbroglio 7.1  
 
 -   `git clone https://github.com/libredotnet/imbroglio --recursive -j8`
--   Open `main/Main.sln`.
+-   Open `Imbroglio.sln`.
 -   Select the **DebugWin32** configuration and **Any CPU** platform (this is important!).
 -   Build the solution.
 

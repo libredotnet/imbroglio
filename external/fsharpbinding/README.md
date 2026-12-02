@@ -80,7 +80,7 @@ You can start Xamarin Studio or MonoDevelop under the debugger using the normal 
 
 ### Building the addin separately (old instructions, unverified)
 
-To configure and compile the addin seperately then the following commands can be executed from the addin directory (/main/external/fsharpbining if cloning as part of monodevelop)
+To configure and compile the addin seperately then the following commands can be executed from the addin directory (/external/fsharpbining if cloning as part of monodevelop)
 
 ```bash
 ./configure.sh 

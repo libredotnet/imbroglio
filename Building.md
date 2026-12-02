@@ -72,7 +72,7 @@ Build NetCoreDbg, starting from the root of the `dotdevelop` folder.
 
 ```bash
 # Build NetCoreDbg (starting from DotDevelop directory)
-cd main/external/Samsung.Netcoredbg
+cd external/Samsung.Netcoredbg
 bash build.sh
 cd ../../..
 ```
@@ -83,10 +83,10 @@ Launch DotDevelop, using one of the 2 options
 
 ```bash
 # Start detached from terminal window
-(mono main/build/bin/MonoDevelop.exe &)
+(mono build/bin/MonoDevelop.exe &)
 
 # Start attached to terminal window
-mono main/build/bin/MonoDevelop.exe
+mono build/bin/MonoDevelop.exe
 ```
 
 ## Building using Dotdevelop
@@ -105,7 +105,7 @@ select Mondevelop.Startup and DebugGnome!!
 
 1. Launch, MonoDevelop
 2. Edit > Preferences > Projects > .NET Core Debuggers
-3. Click `...` and navigate to, `main/build/AddIns/Samsung.Netcoredbg/netcoredbg`
+3. Click `...` and navigate to, `build/AddIns/Samsung.Netcoredbg/netcoredbg`
 4. Click, OK and start debugging  
 
 
@@ -123,7 +123,7 @@ eg, in a terminal, before starting dotdevelop as above...
   
 ```bash
 export MSBuildEnableWorkloadResolver=false
-mono ./main/build/bin/MonoDevelop.exe --no-redirect 
+mono ./build/bin/MonoDevelop.exe --no-redirect 
 ```
 ### CI mainfest
 Take a look at [the CI manifest](https://github.com/dotdevelop/dotdevelop/blob/main/.github/workflows/monodevelop.yml) in case the latest steps differ from above.

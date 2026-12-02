@@ -1,46 +1,46 @@
-[submodule "main/external/debugger-libs"]
+[submodule "external/debugger-libs"]
 	path = external/debugger-libs
 	url = https://github.com/dotdevelop/debugger-libs.git
 	branch = master
-[submodule "main/external/guiunit"]
+[submodule "external/guiunit"]
 	path = external/guiunit
 	url = https://github.com/dotdevelop/guiunit.git
-[submodule "main/external/macdoc"]
+[submodule "external/macdoc"]
 	path = external/macdoc
 	url = https://github.com/dotdevelop/macdoc
-[submodule "main/external/mdtestharness"]
+[submodule "external/mdtestharness"]
 	path = external/mdtestharness
 	url = https://github.com/dotdevelop/mdtestharness.git
-[submodule "main/external/mono-addins"]
+[submodule "external/mono-addins"]
 	path = external/mono-addins
 	url = https://github.com/dotdevelop/mono-addins.git
 	branch = dotdevelop_gtksharp
-[submodule "main/external/mono-tools"]
+[submodule "external/mono-tools"]
 	path = external/mono-tools
 	url = https://github.com/dotdevelop/mono-tools.git
-[submodule "main/external/nrefactory"]
+[submodule "external/nrefactory"]
 	path = external/nrefactory
 	url = https://github.com/dotdevelop/NRefactory.git
-[submodule "main/external/sharpsvn-binary"]
+[submodule "external/sharpsvn-binary"]
 	path = external/sharpsvn-binary
 	url = https://github.com/dotdevelop/sharpsvn-binary.git
-[submodule "main/external/xwt"]
+[submodule "external/xwt"]
 	path = external/xwt
 	url = https://github.com/dotdevelop/xwt
 	branch = dotdevelop
-[submodule "main/external/Xamarin.PropertyEditing"]
+[submodule "external/Xamarin.PropertyEditing"]
 	path = external/Xamarin.PropertyEditing
 	url = https://github.com/dotdevelop/Xamarin.PropertyEditing
 	branch = master
-[submodule "main/external/vs-editor-api"]
+[submodule "external/vs-editor-api"]
 	path = external/vs-editor-api
 	url = https://github.com/dotdevelop/vs-editor-api.git
     branch = dotdevelop_oe_8.1.5
-[submodule "main/external/Monodevelop.Netcoredbg"]
+[submodule "external/Monodevelop.Netcoredbg"]
 	path = external/Monodevelop.Netcoredbg
 	url = https://github.com/dotdevelop/monodevelop.netcoredbg.git
 	branch = dotdevelop
-[submodule "main/external/Samsung.Netcoredbg"]
+[submodule "external/Samsung.Netcoredbg"]
 	path = external/Samsung.Netcoredbg
 	url = https://github.com/dotdevelop/netcoredbg.git
 	branch = dotdevelop

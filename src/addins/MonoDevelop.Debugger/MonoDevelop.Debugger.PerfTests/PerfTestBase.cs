@@ -234,7 +234,7 @@ namespace Mono.Debugging.PerfTests
 
 			Console.WriteLine ("Target Runtime: " + runtime.DisplayRuntimeName + " " + runtime.Version + " " + (IntPtr.Size == 8 ? "64bit" : "32bit"));
 
-			// main/build/tests
+			// build/tests
 			var exe = TargetExePath;
 
 			var cmd = new DotNetExecutionCommand ();

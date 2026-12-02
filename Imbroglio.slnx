@@ -1,0 +1,2587 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="DebugGnome" />
+    <BuildType Name="DebugMac" />
+    <BuildType Name="DebugWin32" />
+    <BuildType Name="Release" />
+    <BuildType Name="ReleaseGnome" />
+    <BuildType Name="ReleaseMac" />
+    <BuildType Name="ReleaseWin32" />
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Folder Name="/Addins/">
+    <Project Path="src/addins/ChangeLogAddIn/ChangeLogAddIn.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/GnomePlatform/GnomePlatform.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/ILAsmBinding/ILAsmBinding.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MacPlatform/MacPlatform.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.AssemblyBrowser/MonoDevelop.AssemblyBrowser.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Autotools/MonoDevelop.Autotools.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.ConnectedServices/MonoDevelop.ConnectedServices.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Gettext/MonoDevelop.Gettext.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.HexEditor/MonoDevelop.HexEditor.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Refactoring/MonoDevelop.Refactoring.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.RegexToolkit/MonoDevelop.RegexToolkit.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.SourceEditor2/MonoDevelop.SourceEditor.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.WebReferences/MonoDevelop.WebReferences.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/AspNet/">
+    <Project Path="src/addins/AspNet/MonoDevelop.AspNet.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/AspNet/Tests/MonoDevelop.AspNet.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/CSharpBinding/">
+    <Project Path="src/addins/CSharpBinding/AspNet/CSharpBinding.AspNet.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/CSharpBinding/Autotools/Autotools.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/CSharpBinding/CSharpBinding.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.DocFood/MonoDevelop.DocFood.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Properties Name="MonoDevelopProperties">
+      <Property Name="BaseDirectory" Value="src\addins\CSharpBinding" />
+    </Properties>
+  </Folder>
+  <Folder Name="/Addins/Deployment/">
+    <Project Path="src/addins/Deployment/MonoDevelop.Deployment.Linux/MonoDevelop.Deployment.Linux.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/Deployment/MonoDevelop.Deployment/MonoDevelop.Deployment.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/FSharpBinding/">
+    <File Path="external/fsharpbinding/build.fsx" />
+    <Project Path="external/fsharpbinding/MonoDevelop.FSharp.Gui/MonoDevelop.FSharp.Gui.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/fsharpbinding/MonoDevelop.FSharp.Shared/MonoDevelop.FSharp.Shared.fsproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/fsharpbinding/MonoDevelop.FSharpBinding/MonoDevelop.FSharp.fsproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/fsharpbinding/MonoDevelop.FSharpi.Service/MonoDevelop.FSharpInteractive.Service.fsproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.AspNetCore/">
+    <Project Path="src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.DevCertInstaller/MonoDevelop.AspNetCore.DevCertInstaller.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.AspNetCore/MonoDevelop.AspNetCore.Tests/MonoDevelop.AspNetCore.Tests.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.Debugger.Soft/">
+    <Project Path="external/debugger-libs/Mono.Debugging.Soft/Mono.Debugging.Soft.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Debugger.Soft/MonoDevelop.Debugger.Soft.AspNet/MonoDevelop.Debugger.Soft.AspNet.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Debugger.Soft/MonoDevelop.Debugger.Soft/MonoDevelop.Debugger.Soft.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Properties Name="MonoDevelopProperties">
+      <Property Name="BaseDirectory" Value="src\addins\MonoDevelop.Debugger.Soft" />
+    </Properties>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.Debugger.VsCodeDebugProtocol/">
+    <Project Path="src/addins/MonoDevelop.Debugger.VSCodeDebugProtocol/MonoDevelop.Debugger.VsCodeDebugProtocol/MonoDevelop.Debugger.VsCodeDebugProtocol.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.Debugger.Win32/">
+    <File Path="external/debugger-libs/eula.rtf" />
+    <File Path="external/debugger-libs/README.txt" />
+    <Project Path="external/debugger-libs/CorApi/CorApi.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/debugger-libs/CorApi2/CorApi2.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/debugger-libs/Mono.Debugging.Win32/Mono.Debugging.Win32.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Debugger.Win32/MonoDevelop.Debugger.Win32/MonoDevelop.Debugger.Win32.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.Debugger/">
+    <Project Path="src/addins/MonoDevelop.Debugger.Gdb/MonoDevelop.Debugger.Gdb.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Debugger.Mac/MonoDevelop.Debugger.Mac.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|*" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|*" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.PerfTests/MonoDevelop.Debugger.PerfTests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Debugger/MonoDevelop.Debugger.Tests/MonoDevelop.Debugger.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.DesignerSupport/">
+    <Project Path="src/addins/MonoDevelop.DesignerSupport.Mac/MonoDevelop.DesignerSupport.Mac.csproj">
+      <BuildType Project="?" />
+      <Platform Project="?" />
+      <Build Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.csproj">
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="DebugMac" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="DebugMac" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.DesignerSupport/MonoDevelop.DesignerSupport.Tests/MonoDevelop.DesignerSupport.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.DotNetCore/">
+    <Project Path="external/Monodevelop.Netcoredbg/MonoDevelop.Debugger.DotNetCore/MonoDevelop.Debugger.DotNetCore.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.DotNetCore/MonoDevelop.DotNetCore.Tests/MonoDevelop.DotNetCore.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.GtkCore/">
+    <Project Path="src/addins/MonoDevelop.GtkCore/libstetic/libstetic.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.GtkCore/libsteticui/libsteticui.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.GtkCore/MonoDevelop.GtkCore.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.PackageManagement/">
+    <Project Path="src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.PackageManagement/MonoDevelop.PackageManagement.Tests/MonoDevelop.PackageManagement.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.Packaging/">
+    <Project Path="src/addins/MonoDevelop.Packaging/MonoDevelop.Packaging.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.Packaging/MonoDevelop.Packaging.Tests/MonoDevelop.Packaging.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/">
+    <Project Path="src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor.Wpf/MonoDevelop.TextEditor.Wpf.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.TextEditor/MonoDevelop.TextEditor/MonoDevelop.TextEditor.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/" />
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/" />
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Core/" />
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Core/Def/">
+    <Project Path="external/vs-editor-api/src/Editor/Core/Def/CoreUtility.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Core/Impl/">
+    <Project Path="external/vs-editor-api/src/Editor/Core/Impl/CoreUtilityImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Imaging/" />
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Imaging/Def/" />
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Language/" />
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Language/Def/">
+    <Project Path="external/vs-editor-api/src/Editor/Language/Def/Intellisense/IntellisenseDef.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Language/Def/Language/LanguageDef.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Language/Def/StandardClassification/StandardClassification.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|*" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|*" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Language/Impl/">
+    <Project Path="external/vs-editor-api/src/Editor/Language/Impl/Language/LanguageImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Language/Util/">
+    <Project Path="external/vs-editor-api/src/Editor/Language/Util/LanguageUtil/LanguageUtil.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Text/" />
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Text/Def/">
+    <Project Path="external/vs-editor-api/src/Editor/Text/Def/Internal/Internal.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Def/TextData/TextData.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Def/TextLogic/TextLogic.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Def/TextUI/TextUI.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Def/TextUICocoa/TextUICocoa.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|*" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|*" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Def/TextUICommon/TextUICommon.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Def/TextUIGtk/TextUIGtk.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Def/TextUIWpf/TextUIWpf.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Text/Impl/">
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/BraceCompletion/BraceCompletionImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/ClassificationAggregator/ClassificationAggregatorImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/ClassificationType/ClassificationTypeImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/Commanding/CommandingImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/DifferenceAlgorithm/DifferenceAlgorithmImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/EditorOperations/EditorOperationsImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/EditorOptions/EditorOptionsImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/EditorPrimitives/EditorPrimitivesImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/Navigation/NavigationImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/Outlining/Outlining.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/PatternMatching/PatternMatchingImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/StandaloneUndo/StandaloneUndoImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/TagAggregator/TagAggregatorImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/TextBufferUndoManager/TextBufferUndoManagerImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/TextModel/TextModelImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/TextSearch/TextSearchImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Text/Impl/XPlat/">
+    <Project Path="external/vs-editor-api/src/Editor/Text/Impl/XPlat/MultiCaretImpl/MultiCaretImpl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/Editor/Text/Util/">
+    <Project Path="external/vs-editor-api/src/Editor/Text/Util/TextDataUtil/TextDataUtil.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Util/TextLogicUtil/TextLogicUtil.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Util/TextUICocoaUtil/TextUICocoaUtil.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Util/TextUIGtkUtil/TextUIGtkUtil.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/Text/Util/TextUIUtil/TextUIUtil.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDevelop.TextEditor/vs-editor-api/FPF/">
+    <Project Path="external/vs-editor-api/src/Editor/FPF/PresentationCore/PresentationCore.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/FPF/PresentationFramework/PresentationFramework.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/FPF/UIAutomationClient/UIAutomationClient.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/FPF/UIAutomationProvider/UIAutomationProvider.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/FPF/UIAutomationTypes/UIAutomationTypes.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/vs-editor-api/src/Editor/FPF/WindowsBase/WindowsBase.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/MonoDeveloperExtensions/">
+    <Project Path="src/addins/MonoDeveloperExtensions/MonoDeveloperExtensions.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDeveloperExtensions/NUnit/NUnit.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/PerformanceDiagnostics/">
+    <Project Path="src/addins/PerformanceDiagnostics/PerformanceDiagnostics/PerformanceDiagnosticsAddIn.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/PerformanceDiagnostics/UIThreadMonitorDaemon/UIThreadMonitorDaemon.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/TextTemplating/">
+    <Project Path="src/addins/TextTemplating/MonoDevelop.TextTemplating/MonoDevelop.TextTemplating.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/UnitTesting/">
+    <Project Path="src/addins/MonoDevelop.UnitTesting.NUnit/MonoDevelop.UnitTesting.NUnit.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.UnitTesting.NUnit/NUnit3Runner/NUnit3Runner.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.UnitTesting.NUnit/NUnitRunner/NUnitRunner.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/MonoDevelop.UnitTesting/MonoDevelop.UnitTesting.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/VBNetBinding/">
+    <Project Path="src/addins/VBNetBinding/VBNetBinding.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/VersionControl/">
+    <Project Path="src/addins/VersionControl/MonoDevelop.VersionControl.Git.Tests/MonoDevelop.VersionControl.Git.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/VersionControl/MonoDevelop.VersionControl.Git/MonoDevelop.VersionControl.Git.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Tests/MonoDevelop.VersionControl.Subversion.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/VersionControl/MonoDevelop.VersionControl.Subversion.Unix/MonoDevelop.VersionControl.Subversion.Unix.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/VersionControl/MonoDevelop.VersionControl.Subversion/MonoDevelop.VersionControl.Subversion.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/VersionControl/MonoDevelop.VersionControl/MonoDevelop.VersionControl.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/VersionControl/Subversion.Win32.Tests/VersionControl.Subversion.Win32.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Project="false" />
+    </Project>
+    <Project Path="src/addins/VersionControl/Subversion.Win32/VersionControl.Subversion.Win32.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Addins/WindowsPlatform/">
+    <Project Path="src/addins/WindowsPlatform/WindowsPlatform/WindowsPlatform.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Properties Name="MonoDevelopProperties">
+      <Property Name="BaseDirectory" Value="src\addins\WindowsPlatform" />
+    </Properties>
+  </Folder>
+  <Folder Name="/Addins/WindowsPlatform/WindowsAPICodePack/">
+    <Project Path="src/addins/WindowsPlatform/WindowsAPICodePack/Core/Core.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/addins/WindowsPlatform/WindowsAPICodePack/Shell/Shell.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Properties Name="MonoDevelopProperties">
+      <Property Name="BaseDirectory" Value="src\addins\WindowsPlatform\WindowsAPICodePack" />
+    </Properties>
+  </Folder>
+  <Folder Name="/Addins/Xml/">
+    <Project Path="src/addins/Xml/MonoDevelop.Xml.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/addins/Xml/Tests/MonoDevelop.Xml.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/contrib/">
+    <Project Path="external/debugger-libs/Mono.Debugger.Soft/Mono.Debugger.Soft.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="external/guiunit/src/framework/GuiUnit_NET_4_5.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Properties Name="MonoDevelopProperties">
+      <Property Name="BaseDirectory" Value="external" />
+    </Properties>
+  </Folder>
+  <Folder Name="/contrib/Mono.Addins/">
+    <Project Path="external/mono-addins/Mono.Addins.CecilReflector/Mono.Addins.CecilReflector.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="external/mono-addins/Mono.Addins.Gui/Mono.Addins.Gui.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="external/mono-addins/Mono.Addins.GuiGtk3/Mono.Addins.GuiGtk3.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="external/mono-addins/Mono.Addins.Setup/Mono.Addins.Setup.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="external/mono-addins/Mono.Addins/Mono.Addins.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/contrib/NRefactory/">
+    <Project Path="external/nrefactory/ICSharpCode.NRefactory.Cecil/ICSharpCode.NRefactory.Cecil.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="external/nrefactory/ICSharpCode.NRefactory.CSharp/ICSharpCode.NRefactory.CSharp.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="external/nrefactory/ICSharpCode.NRefactory/ICSharpCode.NRefactory.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/contrib/Xamarin.PropertyEditing/">
+    <Project Path="external/Xamarin.PropertyEditing/Xamarin.PropertyEditing.Mac/Xamarin.PropertyEditing.Mac.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="?" />
+      <BuildType Solution="Debug|Any CPU" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="?" />
+      <BuildType Solution="Release|Any CPU" Project="?" />
+      <Platform Solution="*|x86" Project="?" />
+      <Platform Solution="DebugGnome|Any CPU" Project="?" />
+      <Platform Solution="DebugWin32|Any CPU" Project="?" />
+      <Platform Solution="Debug|Any CPU" Project="?" />
+      <Platform Solution="ReleaseGnome|Any CPU" Project="?" />
+      <Platform Solution="ReleaseWin32|Any CPU" Project="?" />
+      <Platform Solution="Release|Any CPU" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/Xamarin.PropertyEditing/Xamarin.PropertyEditing/Xamarin.PropertyEditing.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="?" />
+      <BuildType Solution="Debug|Any CPU" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="?" />
+      <BuildType Solution="Release|Any CPU" Project="?" />
+      <Platform Solution="*|x86" Project="?" />
+      <Platform Solution="DebugWin32|Any CPU" Project="?" />
+      <Platform Solution="Debug|Any CPU" Project="?" />
+      <Platform Solution="ReleaseGnome|Any CPU" Project="?" />
+      <Platform Solution="ReleaseWin32|Any CPU" Project="?" />
+      <Platform Solution="Release|Any CPU" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/contrib/Xwt/">
+    <Project Path="external/xwt/Xwt.Gtk.Mac/Xwt.Gtk.Mac.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/xwt/Xwt.Gtk.Windows/Xwt.Gtk.Windows.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/xwt/Xwt.Gtk2/Xwt.Gtk2.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="external/xwt/Xwt.GtkSharp/Xwt.GtkSharp.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="external/xwt/Xwt.WPF/Xwt.WPF.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/xwt/Xwt.XamMac/Xwt.XamMac.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="external/xwt/Xwt/Xwt.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="external/debugger-libs/Mono.Debugging/Mono.Debugging.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/core/MonoDevelop.Core/MonoDevelop.Core.csproj">
+      <BuildDependency Project="msbuild/MDBuildTasks/MDBuildTasks.csproj" />
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/core/MonoDevelop.GtkExtensions/MonoDevelop.GtkExtensions.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="src/core/MonoDevelop.Ide/MonoDevelop.Ide.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/core/MonoDevelop.Startup/MonoDevelop.Startup.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Platform Solution="DebugGnome|Any CPU" Project="x86" />
+      <Platform Solution="DebugMac|Any CPU" Project="x64" />
+      <Platform Solution="DebugWin32|Any CPU" Project="x86" />
+      <Platform Solution="ReleaseGnome|Any CPU" Project="x86" />
+      <Platform Solution="ReleaseMac|Any CPU" Project="x64" />
+      <Platform Solution="ReleaseWin32|Any CPU" Project="x86" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Properties Name="MonoDevelopProperties">
+      <Property Name="BaseDirectory" Value="src\core" />
+    </Properties>
+  </Folder>
+  <Folder Name="/Core/Mono.TextEditor/">
+    <Project Path="src/core/Mono.TextEditor.Shared/Mono.TextEditor.Shared.shproj" />
+  </Folder>
+  <Folder Name="/Core/MonoDevelop.Projects.Format.MSBuild/">
+    <Project Path="src/core/MonoDevelop.Projects.Formats.MSBuild/MonoDevelop.MSBuildBuilder.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Debug" />
+      <Platform Solution="*|x86" Project="?" />
+      <Platform Solution="DebugWin32|Any CPU" Project="x86" />
+      <Platform Solution="ReleaseWin32|Any CPU" Project="x86" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/core/MonoDevelop.Projects.Formats.MSBuild/MonoDevelop.MSBuildResolver/MonoDevelop.MSBuildResolver.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="external/fsharpbinding/MonoDevelop.FSharp.Tests/MonoDevelop.FSharp.Tests.fsproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="src/core/MonoDevelop.TextEditor.Tests/MonoDevelop.TextEditor.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="tests/Ide.Tests/MonoDevelop.Ide.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="tests/IdeUnitTests/IdeUnitTests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="tests/MacPlatform.Tests/MacPlatform.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Project Path="tests/MonoDevelop.Core.Tests.Addin/MonoDevelop.Core.Tests.Addin.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="tests/MonoDevelop.Core.Tests/MonoDevelop.Core.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="tests/MonoDevelop.CSharpBinding.Tests/MonoDevelop.CSharpBinding.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="tests/MonoDevelop.Refactoring.Tests/MonoDevelop.Refactoring.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="tests/TestRunner/TestRunner.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="tests/UnitTests/UnitTests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="tests/UserInterfaceTests/UserInterfaceTests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugWin32|Any CPU" Project="false" />
+      <Build Solution="ReleaseWin32|Any CPU" Project="false" />
+    </Project>
+    <Project Path="tests/WindowsPlatform.Tests/WindowsPlatform.Tests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+      <Build Solution="DebugGnome|Any CPU" Project="false" />
+      <Build Solution="DebugMac|Any CPU" Project="false" />
+      <Build Solution="Debug|Any CPU" Project="false" />
+      <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+      <Build Solution="ReleaseMac|Any CPU" Project="false" />
+      <Build Solution="Release|Any CPU" Project="false" />
+    </Project>
+    <Properties Name="MonoDevelopProperties">
+      <Property Name="BaseDirectory" Value="tests" />
+    </Properties>
+  </Folder>
+  <Folder Name="/tests/performance/">
+    <Project Path="tests/performance/MonoDevelop.Ide.PerfTests/MonoDevelop.Ide.PerfTests.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="tests/performance/MonoDevelop.PerformanceTesting/MonoDevelop.PerformanceTesting.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/tests/ui/">
+    <Project Path="tests/ui/MonoDevelop.UserInterfaceTesting/MonoDevelop.UserInterfaceTesting.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Folder Name="/Tools/">
+    <File Path="../.editorconfig" />
+    <Project Path="src/tools/ExtensionTools/ExtensionTools.csproj">
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugGnome|x86" Project="?" />
+      <BuildType Solution="DebugMac|x86" Project="?" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|x86" Project="?" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseGnome|x86" Project="?" />
+      <BuildType Solution="ReleaseMac|x86" Project="?" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|x86" Project="?" />
+      <Platform Solution="DebugGnome|x86" Project="?" />
+      <Platform Solution="DebugMac|x86" Project="?" />
+      <Platform Solution="DebugWin32|x86" Project="?" />
+      <Platform Solution="ReleaseGnome|x86" Project="?" />
+      <Platform Solution="ReleaseMac|x86" Project="?" />
+      <Platform Solution="ReleaseWin32|x86" Project="?" />
+      <Build Solution="DebugGnome|x86" Project="false" />
+      <Build Solution="DebugMac|x86" Project="false" />
+      <Build Solution="DebugWin32|x86" Project="false" />
+      <Build Solution="ReleaseGnome|x86" Project="false" />
+      <Build Solution="ReleaseMac|x86" Project="false" />
+      <Build Solution="ReleaseWin32|x86" Project="false" />
+    </Project>
+    <Project Path="src/tools/mdhost/mdhost.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|Any CPU" Project="x86" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/tools/mdmonitor/mdmonitor.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+    <Project Path="src/tools/mdtool/mdtool.csproj">
+      <BuildType Solution="*|x86" Project="?" />
+      <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+      <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+      <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+      <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+      <Platform Solution="*|x86" Project="?" />
+      <Platform Solution="DebugGnome|Any CPU" Project="x86" />
+      <Platform Solution="DebugMac|Any CPU" Project="x64" />
+      <Platform Solution="DebugWin32|Any CPU" Project="x86" />
+      <Platform Solution="Debug|Any CPU" Project="x86" />
+      <Platform Solution="ReleaseGnome|Any CPU" Project="x86" />
+      <Platform Solution="ReleaseMac|Any CPU" Project="x64" />
+      <Platform Solution="ReleaseWin32|Any CPU" Project="x86" />
+      <Platform Solution="Release|Any CPU" Project="x86" />
+      <Build Solution="*|x86" Project="false" />
+    </Project>
+  </Folder>
+  <Project Path="msbuild/MDBuildTasks/MDBuildTasks.csproj">
+    <BuildType Solution="*|x86" Project="?" />
+    <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+    <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+    <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+    <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+    <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+    <Platform Solution="*|x86" Project="?" />
+    <Build Solution="*|x86" Project="false" />
+  </Project>
+  <Project Path="po/po.mdproj" Type="9344bdbb-3e7f-41fc-a0dd-8665d75ee146">
+    <BuildType Solution="*|x86" Project="?" />
+    <BuildType Solution="DebugGnome|Any CPU" Project="Debug" />
+    <BuildType Solution="DebugMac|Any CPU" Project="Debug" />
+    <BuildType Solution="DebugWin32|Any CPU" Project="Debug" />
+    <BuildType Solution="ReleaseGnome|Any CPU" Project="Release" />
+    <BuildType Solution="ReleaseMac|Any CPU" Project="Release" />
+    <BuildType Solution="ReleaseWin32|Any CPU" Project="Release" />
+    <Platform Solution="*|x86" Project="?" />
+    <Build Solution="*|x86" Project="false" />
+    <Build Solution="DebugGnome|Any CPU" Project="false" />
+    <Build Solution="DebugMac|Any CPU" Project="false" />
+    <Build Solution="Debug|Any CPU" Project="false" />
+    <Build Solution="ReleaseGnome|Any CPU" Project="false" />
+    <Build Solution="ReleaseMac|Any CPU" Project="false" />
+    <Build Solution="Release|Any CPU" Project="false" />
+  </Project>
+  <Properties Name="MonoDevelopProperties">
+    <Property Name="$0.ChangeLogPolicy" Value="$5" />
+    <Property Name="$0.CSharpFormattingPolicy" Value="$7" />
+    <Property Name="$0.DotNetNamingPolicy" Value="$3" />
+    <Property Name="$0.StandardHeader" Value="$1" />
+    <Property Name="$0.TextStylePolicy" Value="$19" />
+    <Property Name="$0.VersionControlPolicy" Value="$4" />
+    <Property Name="$0.XmlFormattingPolicy" Value="$18" />
+    <Property Name="$1.Text" Value="@\n${FileName}\n \nAuthor:\n      ${AuthorName} &lt;${AuthorEmail}&gt;\n\nCopyright (c) ${Year} ${CopyrightHolder}\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the &quot;Software&quot;), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE." />
+    <Property Name="$10.inheritsSet" Value="null" />
+    <Property Name="$10.scope" Value="text/x-changelog" />
+    <Property Name="$11.inheritsSet" Value="null" />
+    <Property Name="$11.scope" Value="text/html" />
+    <Property Name="$12.inheritsSet" Value="null" />
+    <Property Name="$12.scope" Value="image/svg+xml" />
+    <Property Name="$13.inheritsScope" Value="application/xml" />
+    <Property Name="$13.inheritsSet" Value="null" />
+    <Property Name="$13.scope" Value="application/config+xml" />
+    <Property Name="$14.FileWidth" Value="80" />
+    <Property Name="$14.scope" Value="text/plain" />
+    <Property Name="$15.inheritsSet" Value="null" />
+    <Property Name="$15.scope" Value="application/xml" />
+    <Property Name="$16.scope" Value="application/xml" />
+    <Property Name="$17.inheritsSet" Value="null" />
+    <Property Name="$17.scope" Value="application/config+xml" />
+    <Property Name="$18.inheritsSet" Value="null" />
+    <Property Name="$18.scope" Value="application/config+xml" />
+    <Property Name="$19.inheritsSet" Value="null" />
+    <Property Name="$19.scope" Value="application/json" />
+    <Property Name="$2.inheritsScope" Value="text/plain" />
+    <Property Name="$2.inheritsSet" Value="null" />
+    <Property Name="$2.scope" Value="application/json" />
+    <Property Name="$2.TabsToSpaces" Value="False" />
+    <Property Name="$3.DirectoryNamespaceAssociation" Value="Flat" />
+    <Property Name="$3.ResourceNamePolicy" Value="MSBuild" />
+    <Property Name="$5.inheritsSet" Value="Mono" />
+    <Property Name="$5.UpdateMode" Value="None" />
+    <Property Name="$5.VcsIntegration" Value="None" />
+    <Property Name="$6.FileWidth" Value="80" />
+    <Property Name="$6.scope" Value="text/x-csharp" />
+    <Property Name="$7.IndentSwitchSection" Value="False" />
+    <Property Name="$7.NewLineForCatch" Value="False" />
+    <Property Name="$7.NewLineForClausesInQuery" Value="False" />
+    <Property Name="$7.NewLineForElse" Value="False" />
+    <Property Name="$7.NewLineForFinally" Value="False" />
+    <Property Name="$7.NewLineForMembersInAnonymousTypes" Value="False" />
+    <Property Name="$7.NewLineForMembersInObjectInit" Value="False" />
+    <Property Name="$7.NewLinesForBracesInAccessors" Value="False" />
+    <Property Name="$7.NewLinesForBracesInAnonymousMethods" Value="False" />
+    <Property Name="$7.NewLinesForBracesInAnonymousTypes" Value="False" />
+    <Property Name="$7.NewLinesForBracesInControlBlocks" Value="False" />
+    <Property Name="$7.NewLinesForBracesInLambdaExpressionBody" Value="False" />
+    <Property Name="$7.NewLinesForBracesInObjectCollectionArrayInitializers" Value="False" />
+    <Property Name="$7.NewLinesForBracesInProperties" Value="False" />
+    <Property Name="$7.scope" Value="text/x-csharp" />
+    <Property Name="$7.SpaceAfterMethodCallName" Value="True" />
+    <Property Name="$7.SpaceBeforeOpenSquareBracket" Value="True" />
+    <Property Name="$7.SpacingAfterMethodDeclarationName" Value="True" />
+    <Property Name="$8.inheritsSet" Value="null" />
+    <Property Name="$8.scope" Value="text/x-makefile" />
+    <Property Name="$9.inheritsSet" Value="null" />
+    <Property Name="$9.scope" Value="application/x-addin+xml" />
+    <Property Name="MakeLibPC" Value="True" />
+    <Property Name="MakePkgConfig" Value="False" />
+    <Property Name="outputpath" Value="build\bin\" />
+    <Property Name="Policies" Value="$0" />
+  </Properties>
+</Solution>

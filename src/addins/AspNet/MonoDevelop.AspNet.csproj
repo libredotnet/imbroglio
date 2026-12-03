@@ -85,7 +85,7 @@
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.ServiceModel" />
     <Reference Include="System.Runtime.Serialization" />
-    <PackageReference Include="Microsoft.AspNet.Mvc" version="5.2.7" PrivateAssets="runtime" />
+    <PackageReference Include="Microsoft.AspNet.Mvc" PrivateAssets="runtime" />
     <IncludeCopyLocal Include="System.Web.Mvc.dll" />
     <IncludeCopyLocal Include="System.Web.Razor.dll" />
     <IncludeCopyLocal Include="System.Web.Helpers.dll" />

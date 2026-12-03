@@ -14,7 +14,7 @@
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' " />
   <ItemGroup>
     <Reference Include="System" />
-    <PackageReference Include="SharpSvn.1.8-x86" Version="1.8013.3694.107" PrivateAssets="runtime" />
+    <PackageReference Include="SharpSvn.1.8-x86" PrivateAssets="runtime" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="VersionControl.Subversion.Win32.Tests" />

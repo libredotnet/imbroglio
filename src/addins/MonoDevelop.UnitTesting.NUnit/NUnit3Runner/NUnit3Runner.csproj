@@ -14,7 +14,7 @@
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Xml" />
-    <PackageReference Include="NUnit.Engine" Version="$(NuGetVersionNUnit3)" PrivateAssets="runtime" />
+    <PackageReference Include="NUnit.Engine" PrivateAssets="runtime" />
     <IncludeCopyLocal Include="Mono.Cecil.dll" />
     <IncludeCopyLocal Include="nunit-agent-x86.exe" />
     <IncludeCopyLocal Include="nunit-agent.exe" />

@@ -19,7 +19,7 @@
     <Reference Include="System.Configuration" />
     <Reference Include="System.Runtime" />
     <Reference Include="System.Runtime.Serialization" />
-    <PackageReference Include="Microsoft.TestPlatform.TranslationLayer" Version="$(NuGetVersionMicrosoftTestPlatform)" />
+    <PackageReference Include="Microsoft.TestPlatform.TranslationLayer" />
     <IncludeCopyLocal Include="Microsoft.TestPlatform.CoreUtilities.dll" />
     <IncludeCopyLocal Include="Microsoft.TestPlatform.PlatformAbstractions.dll" />
     <IncludeCopyLocal Include="Microsoft.VisualStudio.TestPlatform.ObjectModel.dll" />

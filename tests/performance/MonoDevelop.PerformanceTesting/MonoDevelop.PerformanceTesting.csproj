@@ -15,7 +15,7 @@
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' " />
   <ItemGroup>
     <Reference Include="System" />
-    <PackageReference Include="NUnit" Version="$(NuGetVersionNUnit2)" />
+    <PackageReference Include="NUnit" />
     <IncludeCopyLocal Include="nunit.framework.dll" />
   </ItemGroup>
   <ItemGroup>

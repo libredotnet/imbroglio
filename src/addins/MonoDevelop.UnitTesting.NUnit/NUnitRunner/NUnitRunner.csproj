@@ -13,8 +13,8 @@
   <ItemGroup>
     <Reference Include="System" />
     <Reference Include="System.Xml" />
-    <PackageReference Include="NUnit" Version="$(NuGetVersionNUnit2)" PrivateAssets="runtime" />
-    <PackageReference Include="NUnitV2.Core" Version="$(NuGetVersionNUnit2)" PrivateAssets="runtime" />
+    <PackageReference Include="NUnit" PrivateAssets="runtime" />
+    <PackageReference Include="NUnitV2.Core" PrivateAssets="runtime" />
     <!-- this is hacky but there is no package that exposes nunit.util.dll as a lib assembly -->
     <DownloadNupkg Include="NUnit.Runners" Version="$(NuGetVersionNUnit2)" />
     <Reference Include="nunit.util" HintPath="$(DownloadNupkgDirectory)NUnit.Runners.$(NuGetVersionNUnit2)\tools\lib\nunit.util.dll" />

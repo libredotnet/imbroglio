@@ -4,8 +4,8 @@
     <OutDir>bin</OutDir>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.Build.Tasks.Core" Version="17.8.3" />
-    <PackageReference Include="System.IO.Compression" Version="4.0.0.0" />
+    <PackageReference Include="Microsoft.Build.Tasks.Core" />
+    <PackageReference Include="System.IO.Compression" />
   </ItemGroup>
   <ItemGroup>
     <None Include="..\MDBuildTasks.targets">

@@ -40,9 +40,9 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="NUnit" Version="$(NuGetVersionNUnit2)" />
-    <PackageReference Include="Newtonsoft.Json" Version="12.0.1" />
-    <PackageReference Include="QuickGraph" Version="3.6.61119.7" />
+    <PackageReference Include="NUnit" />
+    <PackageReference Include="Newtonsoft.Json" />
+    <PackageReference Include="QuickGraph" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Properties\AssemblyInfo.cs" />
